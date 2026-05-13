@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Meu Portfólio</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- FONTES -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap"
+    rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- MENU -->
+
+  <header>
+
+    <div class="logo">
+      Meu Portfólio
+    </div>
+
+    <nav>
+      <a href="#inicio">Início</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#hobbies">Hobbies</a>
+      <a href="#Objetivos">Objetivos</a>
+      <a href="currículo">currículo</a>
+      <a href="#contato">Contato</a>
+    </nav>
+
+  </header>
+
+  <!-- HERO -->
+
+  <section class="hero" id="inicio">
+
+    <div class="hero-text">
+
+      <h1>Emilly V. Bulgarelli</h1>
+
+      <h2>Desenvolvedora</h2>
+
+      <p>
+        Tenho 17 anos e gosto de programação. Comecei a estudar por curiosidade e, com dedicação e
+        prática, transformei o que antes parecia difícil em algo cada vez mais natural e interessante.
+        Tenho conhecimentos em HTML, CSS, JavaScript, Python, Git Bash e noções de SQL. Estou sempre
+        em busca de novos aprendizados e desafios para evoluir como desenvolvedora e ampliar
+        minhas habilidades na área de tecnologia.
+      </p>
+
+      <a href="#projetos" class="btn">
+        Ver Projetos
+      </a>
+
+      <a href="#contato" class="btn">
+        Contato
+      </a>
+
+    </div>
+
+    <div class="hero-image">
+
+      <img src="emi.jpeg"
+        alt="gato preto com acessorios dourados em fundo azul" />
+
+    </div>
+
+  </section>
+
+  <!-- SOBRE -->
+
+  <section id="sobre">
+
+    <h2 class="title">
+      Sobre Mim
+    </h2>
+
+    <div class="about">
+      <p>
+        Meu nome é Emilly, tenho 17 anos e sou uma pessoa curiosa, criativa
+        e apaixonada por aprender coisas novas. Além da programação, gosto
+        de aproveitar meu tempo livre com atividades que refletem um pouco
+        da minha personalidade.
+      </p>
+
+      <p>
+        Adoro cozinhar e experimentar novas receitas, desenhar, ler e jogar.
+        Sou apaixonada por gatos, amo uma boa comida e, como toda pessoa curiosa,
+        também adoro uma boa fofoca. Meu hobby favorito é jogar com meu namorado,
+        porque é um momento divertido em que podemos compartilhar risadas e criar
+        boas lembranças juntos.
+      </p>
+
+      <p>
+        Acredito que meus interesses mostram meu lado criativo, observador e
+        comunicativo — características que também levo para a tecnologia e para
+        tudo o que faço. Estou sempre em busca de novos aprendizados e de
+        experiências que me ajudem a crescer tanto pessoal quanto profissionalmente.
+      </p>
+
+    </div>
+
+  </section>
+
+  <!-- HOBBIES -->
+
+  <section id="hobbies">
+
+    <h2 class="title">
+      Meus Hobbies
+    </h2>
+
+    <div class="hobbies-container">
+
+      <!-- GAMES -->
+      <div class="card">
+
+        <h1>🎮</h1>
+
+        <h3 onclick="toggleLista('games-lista')">
+          Games
+        </h3>
+
+        <ul id="games-lista" class="lista-hobbie">
+          <li>Cobblemon</li>
+          <li>Warframe</li>
+          <li>Doom: The Dark Ages</li>
+        </ul>
+
+      </div>
+
+      <!-- MÚSICA -->
+      <div class="card">
+
+        <h1>🎵</h1>
+
+        <h3 onclick="toggleLista('musica-lista')">
+          Música
+        </h3>
+
+        <ul id="musica-lista" class="lista-hobbie">
+          <li>Older</li>
+          <li>Bring Me Back To Life</li>
+          <li>The Summoning</li>
+        </ul>
+
+      </div>
+
+      <!-- PROGRAMAR -->
+      <div class="card">
+
+        <h1>💻</h1>
+
+        <h3 onclick="toggleLista('programar-lista')">
+          Programar
+        </h3>
+
+        <ul id="programar-lista" class="lista-hobbie">
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>JavaScript</li>
+        </ul>
+
+      </div>
+
+      <!-- FILMES -->
+      <div class="card">
+
+        <h1>🎬</h1>
+
+        <h3 onclick="toggleLista('filmes-lista')">
+          Filmes
+        </h3>
+
+        <ul id="filmes-lista" class="lista-hobbie">
+          <li>Rei Macaco</li>
+          <li>Batman</li>
+          <li>Os Caras Malvados</li>
+        </ul>
+
+      </div>
+    </div>
+
+    <!-- OBJETIVOS -->
+
+    <section id="objetivos">
+
+      <h2 class="title">
+        Objetivos Para o Futuro
+      </h2>
+
+      <div class="objetivos-container">
+
+        <div class="objetivo-card">
+          <h3>🚀 Carreira</h3>
+
+          <p>
+            Atualmente, estou no início da minha trajetória na área de tecnologia,
+            desenvolvendo meus conhecimentos e construindo projetos
+            que me permitem colocar em prática tudo o que venho aprendendo.
+          </p>
+
+        </div>
+
+        <div class="objetivo-card">
+          <h3>💼 Trabalho dos Sonhos</h3>
+
+          <p>
+            Ainda estou descobrindo qual área da tecnologia quero seguir,
+            mas meu trabalho dos sonhos é atuar em um onde eu possa aprender
+            constantemente, enfrentar novos desafios e transformar ideias em
+            soluções úteis e inovadoras.
+          </p>
+        </div>
+
+        <div class="objetivo-card">
+          <h3>🌎 Sonhos</h3>
+
+          <p>
+            Meu sonho é ganhar muito dinheiro fazendo o que gosto,
+            construir uma carreira de sucesso na área da tecnologia.
+            Também quero deixar minha marca no mundo, criando projetos
+            inovadores e úteis que façam a diferença na vida das pessoas.
+          </p>
+        </div>
+
+        <div class="objetivo-card">
+          <h3>📚 Metas</h3>
+
+          <p>
+            Minha meta é ganhar muito dinheiro fazendo o que gosto,
+            ter liberdade para realizar meus sonhos e viver
+            com conforto e tranquilidade.
+          </p>
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- CURRÍCULO -->
+
+    <section id="curriculo">
+
+      <h2 class="title">
+        Currículo & Trajetória
+      </h2>
+
+      <div class="curriculo-container">
+
+        <div class="curriculo-card">
+          <h3>🎓 Cursos</h3>
+
+          <p>
+            Estudando desenvolvimento web com foco em
+            HTML, CSS e JavaScript.
+          </p>
+        </div>
+
+        <div class="curriculo-card">
+          <h3>💻 Projetos</h3>
+
+          <p>
+            Criação de portfólios, páginas responsivas
+            e projetos pessoais para prática de programação.
+          </p>
+        </div>
+
+        <div class="curriculo-card">
+          <h3>📚 Conhecimentos</h3>
+
+          <p>
+            Conhecimento em HTML, CSS, JavaScript,
+            design responsivo e criação de interfaces modernas.
+          </p>
+        </div>
+
+        <div class="curriculo-card">
+          <h3>🚀 Experiência</h3>
+
+          <p>
+            Desenvolvimento de projetos próprios para
+            aprimorar lógica, criatividade e habilidades técnicas.
+          </p>
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- CONTATO -->
+
+    <section id="contato">
+
+      <h2 class="title">
+        Contato
+      </h2>
+
+      <div class="contact">
+
+        <p>📧 emillyb@gmail.com</p>
+
+        <p>📱 @emillybul_07</p>
+
+        <p>💻 github.com/seuuser</p>
+
+      </div>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+      © 2026 - Todos os direitos reservados.
+    </footer>
+
+    <!-- JS -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
